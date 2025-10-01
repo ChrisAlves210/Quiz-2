@@ -1,0 +1,27 @@
+:root {
+  --accent: #ffe81f; /* Star Wars yellow */
+}
+
+h1, h2 {
+  letter-spacing: 0.02em;
+}
+
+button[type="submit"] {
+  background: var(--accent);
+  color: #111;
+  border: none;
+}
+
+.error {
+  border-left: 4px solid #d33;
+  background: #fee;
+  padding: 0.75rem 1rem;
+}
+
+dt {
+  color: #777;
+}
+
+dt, dd {
+  margin: 0.25rem 0;
+}
