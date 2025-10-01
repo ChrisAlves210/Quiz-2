@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Missing People IDs</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@picocss/pico@2/css/pico.min.css">
+  <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+  <main class="container">
+    <nav><a href="/">← Back</a></nav>
+    <h1>Missing People IDs</h1>
+
+    {% if error %}
+      <article class="error">{{ error }}</article>
+    {% endif %}
+
+    {% if missing_ids %}
+      <details open>
+        <summary>{{ missing_ids|length }} gaps found</summary>
+        <p>
+          {% for i in missing_ids %}
+            <span class="tag">{{ i }}</span>
+          {% endfor %}
+        </p>
+      </details>
+    {% else %}
+      <p>No gaps found.</p>
+    {% endif %}
+
+    <p><a href="/missing-people?refresh=1">Refresh</a></p>
+  </main>
+</body>
+</html>

@@ -38,6 +38,14 @@
             <dt>Homeworld</dt><dd>{{ homeworld_name }}</dd>
           {% endif %}
         </dl>
+        {% if films and films|length > 0 %}
+          <h3>Films</h3>
+          <ul>
+            {% for title in films %}
+              <li>{{ title }}</li>
+            {% endfor %}
+          </ul>
+        {% endif %}
       </article>
     {% endif %}
 
